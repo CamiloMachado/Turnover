@@ -9,6 +9,7 @@ A rotatividade voluntária gera custos de contratação, treinamento e perda de 
 * Notebook principal de análise e modelagem em Python (`18-Decision_Tree.ipynb`)
 * Módulo auxiliar `aed.py` (para cálculo de *Information Value* e análise bivariada)
 * Base de dados `base_rh.csv`
+* lista de bibliotecas do Python `requirements.txt`
 
 ## Estrutura da Análise
 1. **Exploração de Dados e Agrupamentos:** Inspeção geral (`info()`, `describe()`), contagem da variável `Funcionario_Deixou_Empresa`, agrupamentos por variáveis como formação, horas extras, equilíbrio de vida, estado civil e frequência de viagens, além de gráficos exploratórios.
@@ -38,4 +39,4 @@ A base de teste apresenta desequilíbrio entre as classes (`255` casos de perman
 
 ## Limitações e Próximos Passos
 * Ampliar a quantidade de registos de colaboradores que deixaram a empresa (ou aplicar abordagens adequadas para desequilíbrio de classes sem alterar artificialmente os valores observados) e avaliar a matriz de confusão.
-* Testar diferentes profundidades (`max_depth`) e incluído um `requirements.txt` para facilitar a reprodutibilidade do projeto.
+* Testar diferentes profundidades (`max_depth`).
