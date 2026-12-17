@@ -27,7 +27,7 @@ A rotatividade voluntária gera custos de contratação, treinamento e perda de 
 * **Médias:** Macro avg F1 `0.58` | Weighted avg F1 `0.83`
 
 ### Análise Crítica
-A base de teste apresenta desequilíbrio entre as classes (`255` casos de permanência vs. `39` casos de saída). Como resultado, o modelo apresenta forte desempenho na identificação de quem permanece, mas *recall* reduzido (`0.15`) na deteção de saídas — um ponto essencial para melhorar com mais dados da classe minoritária, ajuste de limiar/pesos e avaliação de *recall*/*F1* em cenários de retenção de talento.
+A base de teste apresenta desequilíbrio entre as classes (`255` casos de permanência vs. `39` casos de saída). Como resultado, o modelo apresenta forte desempenho na identificação de quem permanece, mas *recall* reduzido (`0.15`) na detecção de saídas — um ponto essencial para melhorar com mais dados da classe minoritária, ajuste de limiar/pesos e avaliação de *recall*/*F1* em cenários de retenção de talento.
 
 ## Tecnologias Utilizadas
 * **Linguagem:** Python
@@ -38,4 +38,4 @@ A base de teste apresenta desequilíbrio entre as classes (`255` casos de perman
 
 ## Limitações e Próximos Passos
 * Ampliar a quantidade de registos de colaboradores que deixaram a empresa (ou aplicar abordagens adequadas para desequilíbrio de classes sem alterar artificialmente os valores observados) e avaliar a matriz de confusão.
-* Testar diferentes profundidades (`max_depth`) e incluir um `requirements.txt` para facilitar a reprodutibilidade do projeto.
+* Testar diferentes profundidades (`max_depth`) e incluído um `requirements.txt` para facilitar a reprodutibilidade do projeto.
