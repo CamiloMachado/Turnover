@@ -1,0 +1,9 @@
+pandas
+numpy
+matplotlib
+seaborn
+statsmodels
+scikit-learn
+openpyxl
+
+(O openpyxl aparece no de Turnover para o caso de você descomentar a linha df_modelo.to_excel('Teste.xlsx'); se não for usar exportação para Excel, se não ele não é necessário.)
